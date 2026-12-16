@@ -1,0 +1,30 @@
+{
+  "status": "verified_v1_3_diagnostic_extension",
+  "synthetic_tests_passed": 64,
+  "new_synthetic_tests": 3,
+  "review_replays": [
+    {
+      "input_scope": "original",
+      "rank5_aggregate_cells": 36,
+      "rank1_replays": 72,
+      "all_aggregate_references_matched": true
+    },
+    {
+      "input_scope": "prior_cold_rebuild",
+      "rank5_aggregate_cells": 36,
+      "rank1_replays": 72,
+      "all_aggregate_references_matched": true
+    }
+  ],
+  "new_cold_raw_reproduction_this_release_check": false,
+  "original_raw_runner_byte_unchanged": true,
+  "old_source_payload_files_unchanged": 90,
+  "old_metadata_files_changed": [
+    "CITATION.cff",
+    "README.md"
+  ],
+  "protected_original_evidence_files_unchanged": 444,
+  "new_fitting_or_parameter_selection": false,
+  "new_independent_experiment": false,
+  "biometric_inputs_models_or_individual_predictions_included": false
+}

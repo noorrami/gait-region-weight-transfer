@@ -35,3 +35,7 @@ No additional code reuse license has been assigned; see LICENSE_STATUS.md. Versi
 ## Ordinal sensitivity supplement
 
 See ORDINAL_ANALYSIS.md and rank_analysis/ for the new post-hoc analysis, all eleven split outcomes and the commands to regenerate them after the raw route. ORCID: https://orcid.org/0009-0008-5726-0942 . The original scientific source is unchanged; ordinal code is a separate addition.
+
+## v1.3.0 diagnostic extension
+
+Rank-5, descriptive split SD and model-payload diagnostics are now included. See REVIEW_DIAGNOSTICS.md for the complete archive-to-diagnostics route and REVIEW_RELEASE_CHECK.json for the actual verification scope. The original v1.2.0 archive remains unchanged. The current version is identified by its GitHub release and source manifest; a DOI must only be assigned after a new archive is actually created.

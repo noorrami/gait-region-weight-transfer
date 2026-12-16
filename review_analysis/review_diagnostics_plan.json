@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-15",
+  "status": "post_hoc_plan_written_before_new_rank5_output",
+  "prior_test_results_known": true,
+  "rank5_scope": "Original split only, both prespecified backbones, all six methods, all three conditions, both fixed views",
+  "score_source": "results/test/v1/scores.npz",
+  "configuration_source": "results/development/v1/selection.json",
+  "tie_rule": "Ascending score, then ascending numeric gallery identity; stable sort of already numerically sorted gallery",
+  "aggregation": "Two repetitions per person per view, equal-person and equal-view mean; 47 people, 188 probe clips per condition",
+  "reporting": "Main text reports primary-backbone coat Rank-5 for BG-selected, equal and lower-only; supplement reports every method, condition and backbone",
+  "rank1_replay_required": true,
+  "new_fits_or_score_computation": false,
+  "new_statistical_tests_or_weight_selection": false,
+  "split_summary": "Unweighted arithmetic mean and sample SD (ddof=1) across all ten existing overlapping split coat contrasts; descriptive spread, no independent-split CI",
+  "memory": "NumPy nbytes of retained primary-backbone model arrays and one distance matrix; excludes runtime/workspaces/I/O; not peak process RAM",
+  "primary_endpoint_unchanged": true
+}
