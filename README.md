@@ -1,6 +1,6 @@
 # Transfer of Gait Region Weights from Bag Carrying to Coat Wearing
 
-Author: Noor Saad. Source release: v1.2.0. Public implementation, tests, study specifications and aggregate findings.
+Author: Noor Saad. Archived scientific source release: v1.3.0. Public implementation, tests, study specifications and aggregate findings.
 
 The classical study tests bag-selected upper/lower GEI score fusion on coat identification with disjoint fitting, validation and test people. The original test is separate from ten overlapping post-test exploratory splits. The cancelled full-body GaitSet branch is excluded.
 
@@ -10,7 +10,7 @@ The classical study tests bag-selected upper/lower GEI score fusion on coat iden
     python -m pytest -q
     python verify_aggregate_results.py
 
-The current suite contains 61 synthetic tests. They validate mathematical/protocol safeguards, not gait recognition accuracy.
+The v1.3.0 suite contains 64 synthetic tests. They validate mathematical/protocol safeguards, not gait recognition accuracy.
 
 ## Complete reproduction from the authorized archive
 
@@ -30,7 +30,7 @@ Original LDA CL BG-selected minus equal fusion was -3.19 percentage points. Its 
 
 The input is the pinned processed CASIA-B mirror, not verified bit-identical original-provider silhouettes. Dataset access/reuse conditions remain separate. No images, GEIs, fitted models or identity-level predictions are distributed. Keep generated reproduction workspaces private.
 
-No additional code reuse license has been assigned; see LICENSE_STATUS.md. Version DOI: https://doi.org/10.5281/zenodo.24229763 . The original v1.1.0 archive remains at https://doi.org/10.5281/zenodo.24225532 . Cite the version in CITATION.cff. Software and methodological references are in SOFTWARE.md.
+No additional code reuse license has been assigned; see LICENSE_STATUS.md. Archived v1.3.0 DOI: https://doi.org/10.5281/zenodo.25307630 . The previous v1.2.0 archive remains at https://doi.org/10.5281/zenodo.24229763 . The original v1.1.0 archive remains at https://doi.org/10.5281/zenodo.24225532 . Cite the version in CITATION.cff. Software and methodological references are in SOFTWARE.md.
 
 ## Ordinal sensitivity supplement
 
@@ -38,4 +38,10 @@ See ORDINAL_ANALYSIS.md and rank_analysis/ for the new post-hoc analysis, all el
 
 ## v1.3.0 diagnostic extension
 
-Rank-5, descriptive split SD and model-payload diagnostics are now included. See REVIEW_DIAGNOSTICS.md for the complete archive-to-diagnostics route and REVIEW_RELEASE_CHECK.json for the actual verification scope. The original v1.2.0 archive remains unchanged. The current version is identified by its GitHub release and source manifest; a DOI must only be assigned after a new archive is actually created.
+Rank-5, descriptive split SD and model-payload diagnostics are now included. See REVIEW_DIAGNOSTICS.md for the complete archive-to-diagnostics route and REVIEW_RELEASE_CHECK.json for the actual verification scope. The original v1.2.0 archive remains unchanged. The v1.3.0 source archive is published at https://doi.org/10.5281/zenodo.25307630 and corresponds to Git commit ba8bb524467163c36ecd4ad1275c2035f10c5706.
+
+## Documentation maintenance
+
+The main branch received documentation/metadata corrections on 23 December 2026: the README now consistently identifies v1.3.0, its 64 synthetic tests and its published DOI; CITATION.cff includes that DOI. The accompanying source manifest is updated for these metadata files. No scientific code, settings, aggregate result, release tag or archived ZIP was changed. For the exact archived package and its original manifest, use the v1.3.0 release/DOI rather than the evolving main branch. These corrections are not a new experimental or software release.
+
+Software creators and article authors are different metadata roles. The software citation retains the documented software creator; prospective article coauthorship does not automatically change the authorship of an existing software release. No additional reuse licence or dataset redistribution permission is assigned by this documentation correction.
