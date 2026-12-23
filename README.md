@@ -57,4 +57,4 @@ test-set evaluation or independent experiment was performed for this patch.
 
 Release: https://github.com/noorrami/gait-region-weight-transfer/releases/tag/v1.3.1
 
-The v1.3.1 Zenodo DOI is not yet reserved or published.
+Version 1.3.1 DOI: https://doi.org/10.5281/zenodo.25582224
